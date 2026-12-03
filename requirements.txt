@@ -1,4 +1,6 @@
-streamlit
-pandas
+streamlit>=1.50
+pandas>=2.1
 plotly
 openpyxl
+numpy
+reportlab
